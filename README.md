@@ -16,7 +16,7 @@
 
 - 📫 How to reach me **aroraarshiya2004@gmail.com**
 
-- ⚡ Fun fact **If space tourism becomes affordable, you’ll find me on the first flight.**
+- ⚡ Fun fact **if space tourism becomes affordable, you’ll find me on the first flight.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
