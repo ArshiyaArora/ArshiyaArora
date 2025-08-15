@@ -1,7 +1,6 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/d8647f02-8b71-4edb-be89-79afcd24d38a" alt="coding" />
+  <img src="https://github.com/user-attachments/assets/d8647f02-8b71-4edb-be89-79afcd24d38a" alt="coding" height="250" width="500"/>
 </p>
-
 
 <h1 align="center">Hi 👋, I'm Arshiya Arora</h1>
 <h3 align="center">Full Stack Developer | Building the web, one commit at a time</h3>
